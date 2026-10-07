@@ -2,8 +2,7 @@
 
 Code and result tables for the article *"Character-level localization of AI-generated and
 foreign-authored fragments in source code with an informative-feature array and a
-self-organizing model collective"* (R. H. Nemov, S. V. Holub; Cherkasy State Technological
-University).
+self-organizing model collective"* (R. H. Nemov; Cherkasy State Technological University).
 
 The method builds a character-level authorship profile by aggregating, over overlapping
 windows of an informative-feature array (IFA), the decisions of a collective of lightweight
