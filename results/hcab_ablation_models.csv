@@ -1,0 +1,6 @@
+﻿variant,f1,f1_nontrivial,precision,recall,acc,smooth,decision,dict,n_test
+single_GMDH,0.5191,0.546,0.3936,0.762,0.6297,2,0.68,509,378
+single_TF_Dense_Standard,0.5695,0.5856,0.4699,0.7226,0.7135,2,0.8,509,378
+single_TF_Dense_Shallow,0.5831,0.5992,0.4684,0.7724,0.7104,2,0.8,509,378
+single_TF_Dense_Deep,0.5643,0.5755,0.4933,0.6592,0.733,2,0.8,509,378
+single_TF_Dense_BatchNorm,0.5688,0.5832,0.4787,0.7007,0.7214,2,0.8,509,378

@@ -1,0 +1,4 @@
+﻿experiment,seed,dim,train_rows,best_iter,train_s,val_f1,smooth,decision,test_all_f1,test_all_p,test_all_r,test_trivial_f1,test_trivial_p,test_trivial_r,test_nontrivial_f1,test_nontrivial_p,test_nontrivial_r,gpt-oss-120b_all_f1,gpt-oss-120b_nontrivial_f1,llama-3.3-70b_all_f1,llama-3.3-70b_nontrivial_f1,llama-4-scout_all_f1,llama-4-scout_nontrivial_f1
+gbdt:ctx+line+nb+rel,42,3714,116328,1861,926.0,0.6563,0,0.6,0.6538,0.5635,0.7785,0.6313,0.6204,0.6426,0.6583,0.5537,0.8115,0.6786,0.6698,0.6427,0.6682,0.4973,0.5121
+gbdt:ctx+line+nb+rel,43,3714,116328,1900,936.9,0.6552,0,0.62,0.6572,0.5646,0.7861,0.6311,0.619,0.6437,0.6624,0.5553,0.8206,0.6814,0.6741,0.6485,0.6734,0.4945,0.5105
+gbdt:ctx+line+nb+rel,44,3714,116328,2032,983.7,0.6596,0,0.64,0.6582,0.5625,0.7932,0.6344,0.6169,0.6528,0.663,0.5531,0.8273,0.6798,0.6711,0.6525,0.6782,0.5,0.513

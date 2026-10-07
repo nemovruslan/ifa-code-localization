@@ -1,0 +1,5 @@
+﻿variant,f1,f1_nontrivial,precision,recall,acc,smooth,decision,dict,n_test
+baseline_charLR,0.5076,0.5309,0.4266,0.6266,0.6812,0,0.5,2048,378
+full,0.5884,0.6038,0.481,0.7576,0.7221,2,0.8,509,378
+minus_local_dInf,0.5837,0.5969,0.4788,0.7475,0.7204,2,0.8,899,378
+single_GMDH,0.5191,0.546,0.3936,0.762,0.6297,2,0.68,509,378

@@ -1,0 +1,4 @@
+﻿variant,dim,val_f1,smooth,decision,test_all_f1,test_all_p,test_all_r,test_trivial_f1,test_trivial_p,test_trivial_r,test_nontrivial_f1,test_nontrivial_p,test_nontrivial_r,gpt-oss-120b_all_f1,gpt-oss-120b_nontrivial_f1,llama-3.3-70b_all_f1,llama-3.3-70b_nontrivial_f1,llama-4-scout_all_f1,llama-4-scout_nontrivial_f1
+ctx+line+nb,2148,0.6384,1,0.5,0.6418,0.539,0.7932,0.6239,0.5352,0.7479,0.6462,0.5398,0.8046,0.6706,0.6617,0.622,0.6494,0.4593,0.4853
+ctx+line+nb+ba,3222,0.6378,1,0.54,0.6383,0.5273,0.8083,0.6159,0.5093,0.7791,0.6439,0.5319,0.8156,0.6698,0.6601,0.615,0.6456,0.4511,0.4843
+all,4296,0.6399,1,0.54,0.6381,0.5263,0.8104,0.6113,0.501,0.784,0.645,0.5328,0.8171,0.6683,0.659,0.6161,0.6501,0.4544,0.483

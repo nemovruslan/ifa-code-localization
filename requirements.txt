@@ -1,0 +1,8 @@
+numpy>=1.23
+pandas>=1.5
+tensorflow>=2.13          # dense members of the model collective
+scikit-learn>=1.3         # logistic-regression baselines
+lightgbm>=4.0             # gradient-boosted member
+torch>=2.1                # CodeBERT baseline only
+transformers>=4.40        # CodeBERT baseline only
+matplotlib>=3.7           # figures
