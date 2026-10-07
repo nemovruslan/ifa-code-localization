@@ -93,4 +93,4 @@ author on reasonable request. The result tables of these experiments are in `res
 
 If you use this code, please cite the article (citation will be added on publication).
 
-Contact: Ruslan H. Nemov, ORCID 0009-0006-3219-450X.
+Contact: Ruslan H. Nemov, r.nemov@chdtu.edu.ua, ORCID 0009-0006-3219-450X.
