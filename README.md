@@ -1,8 +1,12 @@
-# Character-level localization of AI-generated and foreign-authored fragments in source code
+# Line-level localization of AI-generated and third-party fragments in source code
 
-Code and result tables for the article *"Character-level localization of AI-generated and
-foreign-authored fragments in source code with an informative-feature array and a
-self-organizing model collective"* (R. H. Nemov; Cherkasy State Technological University).
+Code and result tables for the article *"Line-level localization of AI-generated and
+third-party fragments in source code"*.
+
+**Authors:** Ruslan H. Nemov (ORCID [0009-0006-3219-450X](https://orcid.org/0009-0006-3219-450X)),
+Serhii V. Holub (ORCID [0000-0002-5523-6120](https://orcid.org/0000-0002-5523-6120)) —
+Department of Software of Automated Systems, Cherkasy State Technological University,
+Cherkasy, Ukraine.
 
 The method builds a character-level authorship profile by aggregating, over overlapping
 windows of an informative-feature array (IFA), the decisions of a collective of lightweight
@@ -93,4 +97,5 @@ author on reasonable request. The result tables of these experiments are in `res
 
 If you use this code, please cite the article (citation will be added on publication).
 
-Contact: Ruslan H. Nemov, r.nemov@chdtu.edu.ua, ORCID 0009-0006-3219-450X.
+Contact (corresponding author): Ruslan H. Nemov, r.nemov@chdtu.edu.ua.
+Serhii V. Holub: s.holub@chdtu.edu.ua.
